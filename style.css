@@ -1,0 +1,107 @@
+/* Style utama untuk website CV */
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f2f5f9;
+    color: #222;
+}
+
+h1, h2, h3 {
+    margin-top: 0;
+}
+
+header {
+    background: linear-gradient(to right, #0f172a, #1d4ed8);
+    color: white;
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.foto-profil {
+    width: 220px;
+    height: 220px;
+    object-fit: cover;
+    object-position: top center;
+    border-radius: 50%;
+    border: 5px solid white;
+    margin-bottom: 20px;
+}
+
+section {
+    background-color: white;
+    margin: 25px auto;
+    padding: 25px;
+    max-width: 900px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+h2 {
+    color: #1d4ed8;
+    border-bottom: 2px solid #1d4ed8;
+    padding-bottom: 8px;
+}
+
+p {
+    line-height: 1.7;
+    text-align: justify;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+table, th, td {
+    border: 1px solid #999;
+}
+
+th {
+    background-color: #1d4ed8;
+    color: white;
+}
+
+th, td {
+    padding: 10px;
+    text-align: left;
+}
+
+ul, ol {
+    line-height: 1.8;
+}
+
+a {
+    color: #1d4ed8;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+footer {
+    text-align: center;
+    background-color: #0f172a;
+    color: white;
+    padding: 20px;
+    margin-top: 30px;
+}
+/* Style untuk galeri gambar */
+.galeri {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    margin-top: 15px;
+}
+
+.galeri img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+    background-color: white;
+}
